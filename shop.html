@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bookstore and backpack, Azad Swailim</title>
+<meta name="description" content="A tiny bookstore and a tiny inventory system.">
+<meta name="theme-color" content="#0b5d5e">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Pixelify+Sans:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap top">
+  <a class="logo" href="index.html"><img src="img/favicon.svg" alt="" width="36" height="36">Azad Swailim</a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="about.html">About</a>
+    <a href="arcade.html" aria-current="page">Arcade</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="shop" id="shop">
+    <div class="wrap">
+      <p class="back"><a href="arcade.html">Back to the arcade</a></p>
+      <h1 class="title">The bookstore</h1>
+      <p class="sub">A tiny version of the kind of store I'm building. The books are invented. Coins from the <a href="ride.html">bike ride</a> work here.</p>
+      <div class="counter">
+        <ul class="shelf" id="shelf"></ul>
+        <div class="till">
+          <p class="wallet">Your coins: <strong id="wallet"></strong></p>
+          <h3>Your cart</h3>
+          <ul id="cart"></ul>
+          <p class="total" id="total"></p>
+          <button class="button" type="button" id="checkout">Check out</button>
+          <p id="receipt" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pack" id="backpack">
+    <div class="wrap">
+      <h2>My backpack</h2>
+      <p class="sub">A playful take on my inventory management system: use things up, restock them, and watch for what runs low.</p>
+      <div class="counter">
+        <ul class="grid" id="pack"></ul>
+        <div class="item" id="item" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a href="mailto:swailim17feb@gmail.com">swailim17feb@gmail.com</a>
+    <a href="https://github.com/AzadSwailim">GitHub</a>
+    <a href="https://www.linkedin.com/in/azad-swailim/">LinkedIn</a>
+    <button class="sound" type="button" id="sound" aria-pressed="false">Sound: off</button>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/achievements.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/coins.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/cheat.js"></script>
+</body>
+</html>

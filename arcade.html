@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arcade, Azad Swailim</title>
+<meta name="description" content="Small games by Azad Swailim, made from real projects and internships.">
+<meta name="theme-color" content="#0b5d5e">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Pixelify+Sans:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap top">
+  <a class="logo" href="index.html"><img src="img/favicon.svg" alt="" width="36" height="36">Azad Swailim</a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="about.html">About</a>
+    <a href="arcade.html" aria-current="page">Arcade</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="arcade">
+    <div class="wrap">
+      <h1 class="title">Arcade</h1>
+      <p class="sub">Every game here comes from something real: a project, an internship or a habit.</p>
+      <ul class="cards">
+        <li><a href="boss.html"><img src="img/boss.svg" alt="" width="84" height="77"><span><strong>Boss fight</strong>Find the unsafe line of code. From my final year project.</span></a></li>
+        <li><a href="ride.html"><img src="img/bike.svg" alt="" width="84" height="77"><span><strong>Bike ride</strong>Ride from college to my next internship.</span></a></li>
+        <li><a href="shop.html"><img src="img/books.svg" alt="" width="84" height="77"><span><strong>Bookstore</strong>Spend your coins. From the store I'm building.</span></a></li>
+        <li><a href="shop.html#backpack"><img src="img/box.svg" alt="" width="84" height="77"><span><strong>Backpack</strong>Use, restock, repeat. From my inventory system.</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="scores" id="scores">
+    <div class="wrap">
+      <h2>High scores</h2>
+      <p class="sub">The best runs on this device</p>
+      <div class="split">
+        <div><h3>Boss fight</h3><ol id="scores-boss"></ol></div>
+        <div><h3>Bike ride</h3><ol id="scores-ride"></ol></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="badges" id="achievements">
+    <div class="wrap">
+      <h2>Achievements</h2>
+      <p class="sub" id="badge-count"></p>
+      <ul id="badge-list"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a href="mailto:swailim17feb@gmail.com">swailim17feb@gmail.com</a>
+    <a href="https://github.com/AzadSwailim">GitHub</a>
+    <a href="https://www.linkedin.com/in/azad-swailim/">LinkedIn</a>
+    <button class="sound" type="button" id="sound" aria-pressed="false">Sound: off</button>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/achievements.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/scores.js"></script>
+<script src="js/cheat.js"></script>
+</body>
+</html>

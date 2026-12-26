@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azad Swailim, full stack and AI developer</title>
+<meta name="description" content="Portfolio of Azad Swailim, a final year computer science student in Chennai who builds full stack web apps and AI projects.">
+<meta name="theme-color" content="#0b5d5e">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Pixelify+Sans:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap top">
+  <a class="logo" href="index.html"><img src="img/favicon.svg" alt="" width="36" height="36">Azad Swailim</a>
+  <nav aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="about.html">About</a>
+    <a href="arcade.html">Arcade</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="wrap hero">
+    <div class="intro">
+      <h1>Azad Swailim</h1>
+      <p>Final year computer science student at Crescent University, Vandalur. I build full stack web apps and AI projects, and I'm looking for a team to join.</p>
+      <div class="choices">
+        <a class="button" href="arcade.html">Play</a>
+        <a class="button plain" href="projects.html">Skip the game, see my work</a>
+      </div>
+    </div>
+    <button class="player" type="button" aria-label="Make the character jump">
+      <span>
+        <img src="img/player.svg" alt="" width="320" height="520">
+        <img class="shades" src="img/shades.svg" alt="" width="240" height="80">
+      </span>
+    </button>
+  </section>
+
+  <section class="menu">
+    <div class="wrap">
+      <h2>Choose a level</h2>
+      <ul class="cards">
+        <li><a href="projects.html"><img src="img/shield.svg" alt="" width="84" height="77"><span><strong>Projects</strong>What I've built and what I'm building</span></a></li>
+        <li><a href="about.html"><img src="img/face.svg" alt="" width="84" height="77"><span><strong>About me</strong>My internships, skills and studies</span></a></li>
+        <li><a href="arcade.html"><img src="img/pad.svg" alt="" width="84" height="77"><span><strong>Arcade</strong>Four games made from my projects</span></a></li>
+        <li><a href="contact.html"><img src="img/player-two.svg" alt="" width="84" height="77"><span><strong>Contact</strong>Add me to your team</span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a href="mailto:swailim17feb@gmail.com">swailim17feb@gmail.com</a>
+    <a href="https://github.com/AzadSwailim">GitHub</a>
+    <a href="https://www.linkedin.com/in/azad-swailim/">LinkedIn</a>
+    <button class="sound" type="button" id="sound" aria-pressed="false">Sound: off</button>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/achievements.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/home.js"></script>
+<script src="js/cheat.js"></script>
+</body>
+</html>

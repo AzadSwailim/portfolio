@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bike ride, Azad Swailim</title>
+<meta name="description" content="Ride from college to the next internship.">
+<meta name="theme-color" content="#0b5d5e">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Pixelify+Sans:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap top">
+  <a class="logo" href="index.html"><img src="img/favicon.svg" alt="" width="36" height="36">Azad Swailim</a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="about.html">About</a>
+    <a href="arcade.html" aria-current="page">Arcade</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="ride" id="ride">
+    <div class="wrap">
+      <p class="back"><a href="arcade.html">Back to the arcade</a></p>
+      <h1 class="title">Go for a ride</h1>
+      <p class="sub">Ride from college to my next internship. Press space, press the up arrow or tap to jump.</p>
+      <div class="game" id="ride-game">
+        <canvas id="ride-canvas" role="img" aria-label="A bike riding game. The stops are the same projects and internships listed on this page."></canvas>
+        <p class="coins" id="ride-coins" hidden></p>
+        <div class="sign" id="ride-sign" role="status"></div>
+        <div class="start" id="ride-start">
+          <p id="ride-message">Jump the potholes and barriers. Grab the coins.</p>
+          <button class="button" type="button" id="ride-play">Start riding</button>
+          <div id="ride-score"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a href="mailto:swailim17feb@gmail.com">swailim17feb@gmail.com</a>
+    <a href="https://github.com/AzadSwailim">GitHub</a>
+    <a href="https://www.linkedin.com/in/azad-swailim/">LinkedIn</a>
+    <button class="sound" type="button" id="sound" aria-pressed="false">Sound: off</button>
+  </div>
+</footer>
+
+<dialog id="name-box" aria-labelledby="name-title">
+  <form method="dialog" id="name-form">
+    <h2 id="name-title"></h2>
+    <label for="name">Your name</label>
+    <input id="name" maxlength="10" autocomplete="nickname" required>
+    <div class="choices">
+      <button class="button" value="save">Save score</button>
+      <button class="button plain" value="cancel" formnovalidate>Cancel</button>
+    </div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/achievements.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/scores.js"></script>
+<script src="js/coins.js"></script>
+<script src="js/ride.js"></script>
+<script src="js/cheat.js"></script>
+</body>
+</html>

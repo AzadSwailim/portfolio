@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact, Azad Swailim</title>
+<meta name="description" content="Email, GitHub and LinkedIn for Azad Swailim.">
+<meta name="theme-color" content="#0b5d5e">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Pixelify+Sans:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap top">
+  <a class="logo" href="index.html"><img src="img/favicon.svg" alt="" width="36" height="36">Azad Swailim</a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="about.html">About</a>
+    <a href="arcade.html">Arcade</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="contact">
+    <div class="wrap contact-box">
+      <div>
+        <h1 class="title">Ready to play?</h1>
+        <p>I'm a final year student looking for a team to join. If you're hiring, email is the best way to reach me.</p>
+        <p class="mail"><a href="mailto:swailim17feb@gmail.com">swailim17feb@gmail.com</a></p>
+        <div class="links">
+          <button class="button" type="button" id="copy" data-email="swailim17feb@gmail.com">Copy email</button>
+          <a class="button plain" href="https://github.com/AzadSwailim">GitHub</a>
+          <a class="button plain" href="https://www.linkedin.com/in/azad-swailim/">LinkedIn</a>
+        </div>
+        <p class="said" role="status" id="said"></p>
+      </div>
+      <div class="team" role="img" aria-label="My character standing next to an empty spot for player two">
+        <img src="img/player.svg" alt="" width="200" height="325">
+        <img src="img/player-two.svg" alt="" width="200" height="325">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a href="mailto:swailim17feb@gmail.com">swailim17feb@gmail.com</a>
+    <a href="https://github.com/AzadSwailim">GitHub</a>
+    <a href="https://www.linkedin.com/in/azad-swailim/">LinkedIn</a>
+    <button class="sound" type="button" id="sound" aria-pressed="false">Sound: off</button>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/achievements.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/contact.js"></script>
+<script src="js/cheat.js"></script>
+</body>
+</html>

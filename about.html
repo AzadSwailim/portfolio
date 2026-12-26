@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About, Azad Swailim</title>
+<meta name="description" content="The internships, studies and skills of Azad Swailim, a final year computer science student in Chennai.">
+<meta name="theme-color" content="#0b5d5e">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Pixelify+Sans:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap top">
+  <a class="logo" href="index.html"><img src="img/favicon.svg" alt="" width="36" height="36">Azad Swailim</a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="about.html" aria-current="page">About</a>
+    <a href="arcade.html">Arcade</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="quests" id="experience">
+    <div class="wrap">
+      <h1 class="title">About me</h1>
+      <p class="sub">I started coding because I wanted to find out how things work. When I'm not doing that, I'm with friends, playing video games or out on a bike ride.</p>
+      <h2>Quest log</h2>
+      <div class="log">
+        <section>
+          <h3>Active</h3>
+          <ul>
+            <li class="now"><h4><a href="projects.html#security">Code security AI</a></h4><p>My final year project: finding security weaknesses in code, and explaining them.</p></li>
+            <li class="now"><h4><a href="projects.html#bookstore">Bookstore website</a></h4><p>A complete online store for a local bookstore.</p></li>
+            <li class="now"><h4>Computer science and engineering</h4><p>Crescent University, Vandalur. Final year.</p></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Next</h3>
+          <ul>
+            <li class="next"><h4>AI intern, Prolync</h4><p>Chennai.</p></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Completed</h3>
+          <ul>
+            <li class="done"><h4>AI and full stack intern, APM Kingstrack</h4><p>Chennai.</p></li>
+            <li class="done"><h4><a href="projects.html#inventory">Inventory management system</a></h4><p>A system for keeping track of stock.</p></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <div class="wrap">
+      <h2>Skill tree</h2>
+      <p class="sub">Pick a skill to light up the path to it</p>
+      <div class="tree" id="tree">
+        <ul>
+          <li><button type="button" data-skill="curiosity">Curiosity</button>
+            <ul>
+              <li><button type="button" data-skill="fullstack">Full stack</button>
+                <ul>
+                  <li><button type="button" data-skill="mongodb">MongoDB</button></li>
+                  <li><button type="button" data-skill="express">Express</button></li>
+                  <li><button type="button" data-skill="react">React</button></li>
+                  <li><button type="button" data-skill="node">Node.js</button></li>
+                </ul>
+              </li>
+              <li><button type="button" data-skill="ai">AI</button>
+                <ul>
+                  <li><button type="button" data-skill="explainable">Explainable AI</button></li>
+                  <li><button type="button" data-skill="vibe">Vibe coding</button></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <div class="skill-text" id="skill-text" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="talk" id="talk">
+    <div class="wrap talk-box">
+      <img src="img/face.svg" alt="" width="168" height="168">
+      <div>
+        <h2>Talk to me</h2>
+        <p class="speech"><span class="sr" id="speech-full" aria-live="polite"></span><span id="speech" aria-hidden="true"></span></p>
+        <div class="asks" id="asks"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a href="mailto:swailim17feb@gmail.com">swailim17feb@gmail.com</a>
+    <a href="https://github.com/AzadSwailim">GitHub</a>
+    <a href="https://www.linkedin.com/in/azad-swailim/">LinkedIn</a>
+    <button class="sound" type="button" id="sound" aria-pressed="false">Sound: off</button>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/achievements.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/skills.js"></script>
+<script src="js/talk.js"></script>
+<script src="js/cheat.js"></script>
+</body>
+</html>

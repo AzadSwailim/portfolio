@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects, Azad Swailim</title>
+<meta name="description" content="Projects by Azad Swailim: explainable AI for code security, a bookstore website and an inventory management system.">
+<meta name="theme-color" content="#0b5d5e">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Pixelify+Sans:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap top">
+  <a class="logo" href="index.html"><img src="img/favicon.svg" alt="" width="36" height="36">Azad Swailim</a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="projects.html" aria-current="page">Projects</a>
+    <a href="about.html">About</a>
+    <a href="arcade.html">Arcade</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="projects" id="projects">
+    <div class="wrap">
+      <h1 class="title">Projects</h1>
+      <p class="sub">Choose one to see what it is</p>
+
+      <!-- To add a project: copy one button and one panel, and give them a new matching id. -->
+      <div class="tabs" aria-label="Projects">
+        <button type="button" id="tab-security" aria-controls="security">Code security AI</button>
+        <button type="button" id="tab-bookstore" aria-controls="bookstore">Bookstore website</button>
+        <button type="button" id="tab-inventory" aria-controls="inventory">Inventory system</button>
+      </div>
+
+      <div class="screen">
+        <article class="panel" id="security" aria-labelledby="tab-security">
+          <img src="img/shield.svg" alt="" width="190" height="180">
+          <div>
+            <h3>Explainable AI-based source code vulnerability detection system</h3>
+            <p>My final year project. It looks for security weaknesses in source code and explains why each one was flagged, so a developer can judge the warning and fix the problem.</p>
+            <p class="status">In progress</p>
+          </div>
+        </article>
+
+        <article class="panel" id="bookstore" aria-labelledby="tab-bookstore">
+          <img src="img/books.svg" alt="" width="190" height="180">
+          <div>
+            <h3>E-commerce website for a local bookstore</h3>
+            <p>A complete online store for a local bookstore, which I'm building now.</p>
+            <p class="status">In progress</p>
+          </div>
+        </article>
+
+        <article class="panel" id="inventory" aria-labelledby="tab-inventory">
+          <img src="img/box.svg" alt="" width="190" height="180">
+          <div>
+            <h3>Inventory management system</h3>
+            <p>A system for keeping track of stock.</p>
+            <p class="status">Completed</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a href="mailto:swailim17feb@gmail.com">swailim17feb@gmail.com</a>
+    <a href="https://github.com/AzadSwailim">GitHub</a>
+    <a href="https://www.linkedin.com/in/azad-swailim/">LinkedIn</a>
+    <button class="sound" type="button" id="sound" aria-pressed="false">Sound: off</button>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/achievements.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/projects.js"></script>
+<script src="js/cheat.js"></script>
+</body>
+</html>
